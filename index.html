@@ -3,135 +3,47 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Les Grands Explorateurs</title>
+    <title>EcoShop - Accueil</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.css">
+
+    <style>
+        @font-face {
+            font-family: 'EcoFont';
+            src: url('https://fonts.gstatic.com/s/poppins/v20/pxiByp8kv8JHgFVrLEj6Z1xlFd2JQEk.woff2') format('woff2');
+        }
+        body { font-family: 'EcoFont', sans-serif; }
+        .hero-banner { background: #e8f5e9; padding: 60px 20px; text-align: center; background: #e8f5e9; }
+    </style>
 </head>
 <body>
-    <header>
-        <h1>Les Grands Explorateurs 2</h1>
-        <ul>
-            <li><a href="#biographie">Biographie de Christophe Colomb</a></li> 
-            <li><a href="#explorateurs">Les 3 Plus Grands Explorateurs</a></li>
-            <li><a href="#découvertes">Tableau des découvertes</a></li>
-            <li><a href="#contact">Contactez-nous</a></li>
-        </ul>
-    </header>
-    
-    <section>
-        <h2 id="biographie">Biographie de Christophe Colomb</h2>
-        <img src="../../Documents/HTML/Projets_Explorateurs/assets/images/colomb.jpg" alt="Christophe Colomb">
-        <p>Christophe Colomb (en italien : Cristoforo Colombo ; en espagnol : Cristóbal Colón), né entre le 25 août et le 31 octobre 1451 à Gênes, et mort le 20 mai 1506 à Valladolid, est un navigateur au service des rois catholiques d'Espagne.</p>
-        <p>Il est célèbre pour avoir effectué quatre voyages transatlantiques pour le compte des souverains espagnols, ce qui a mené à la découverte européenne du continent américain en 1492. Bien qu'il n'ait pas été le premier Européen à atteindre l'Amérique (les Vikings l'ayant précédé de plusieurs siècles), ses voyages ont marqué le début de la colonisation européenne durable des Amériques.</p>
-        <p>Persuadé qu'il pouvait atteindre les Indes en naviguant vers l'Ouest, il a sous-estimé la circonférence de la Terre. Ses expéditions ont ouvert la voie à l'échange colombien, un vaste transfert de plantes, d'animaux, de cultures, de populations humaines et de technologies entre le Nouveau Monde et l'Ancien Monde.</p>
-        <iframe width="560" height="315" src="https://www.youtube.com/embed/cE0Khx9CgHQ?si=efK9sz5SJ5v1q7Rs" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-    </section>
 
-    <section>
-        <h2 id="explorateurs">Les 3 Plus Grands Explorateurs</h2>
-        <h3>Colomb</h3>
-            <img src="../../Documents/HTML/Projets_Explorateurs/assets/images/colomb.jpg" alt="Christophe Colomb" width="300">
-            <p>Christophe Colomb, né en 1451 sur le territoire de la république de Gênes et mort le 20 mai 1506 à Valladolid, est un navigateur génois. Il est le premier explorateur de l'histoire moderne à traverser l'océan Atlantique en découvrant une route aller-retour entre le continent américain et l'Europe.</p>
-        <h3>Vasco de Gama</h3>
-            <img src="../../Documents/HTML/Projets_Explorateurs/assets/images/vasco.jpg" alt="Vasco de Gama" width="300">
-            <p>Vasco de Gama né vers 1460 ou 1469 à Sines et mort le 24 décembre 1524 à Cochin aux Indes orientales, est un grand navigateur portugais, considéré comme le premier Européen à atteindre les Indes</p>
-        <h3>Magellan</h3>
-            <img src="../../Documents/HTML/Projets_Explorateurs/assets/images/magellan.jpg" alt="Magellan" width="300">
-            <p>Fernand de Magellan est un grand navigateur portugais. Très jeune, il participe à plusieurs expéditions avant de proposer, en 1517, un projet de tour du monde au roi du Portugal.</p>
-    </section>
+<nav class="navbar navbar-dark bg-success fixed-top" style="padding: 20px;">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="#">🌿 EcoShop</a>
+        <div>
+            <a href="catalog.html" style="color:white; margin-right:15px;">Catalogue</a>
+            <a href="dashboard.html" style="color:white;">Mon Compte</a>
+        </div>
+    </div>
+</nav>
 
-    <section>
-        <h2 id="découvertes">Tableau des découvertes</h2>
-            <table border="1" cellspacing="0">
-                <caption>Tableau des découvertes</caption>
-                <tr> <!--tr pour définir une ligne de cellule dans le tableau-->
-                    <td>Nom de l'explorateur</td>
-                    <td>Nationalité</td>
-                    <td>Année découverte</td>
-                    <td>Territoire découvert</td>
-                    <td>Navire principal</td>
-                </tr>
-                <tr>
-                    <td>Christophe Colom</td>
-                    <td>Italien</td>
-                    <td>1492</td>
-                    <td>Amérique (Bahamas)</td>
-                    <td>Santa Maria</td>
-                </tr>
-                <tr>
-                    <td>Vasco de Gama</td>
-                    <td>Portugais</td>
-                    <td>1498</td>
-                    <td>Route des Indes</td>
-                    <td>São Gabriel</td>
-                </tr>
-                <tr>
-                   <td>Fernand de Magellan</td>
-                    <td>Portugais</td>
-                    <td>1520</td>
-                    <td>Détroit de Magellan</td>
-                    <td>Trinidad</td> 
-                </tr>
-                <tr>
-                    <td>Jacques Cartier</td>
-                    <td>Français</td>
-                    <td>1534</td>
-                    <td>Canada (Saint-Laurent)</td>
-                    <td>Grande Hermine</td>
-                </tr>
-                <tr>
-                    <td>Amerigo Vespucci</td>
-                    <td>Italien</td>
-                    <td>1499</td>
-                    <td>Côte de l'Amérique</td>
-                    <td>San Antiago</td>
-                </tr>
-        </table>
-    </section>
-    <section>
-        <h2 id="contact">Contactez-nous</h2>
-            <form>
-                <ul>
-                <li>
-                    <label for="nom">Nom :</label>
-                    <input type="text" placeholder="Nom" required> <!--type text pour écrire du texte-->
-                </li>
-                 <li>
-                    <label for="prénom">Prénom :</label>
-                    <input type="text" placeholder="Prénom" required>
-                </li>
-                <li>
-                    <label for="email">E-mail:</label>
-                    <input type="email" placeholder="mail@mail.com" required>
-                </li>
-                <li>
-                        <label for="destination">Quelle prochaine destination voulez-vous explorer ?</label>
-                    <input type="checkbox">
-                        <label>Colomb</label>
-                    <input type="checkbox">
-                        <label>Vasco de Gama</label>
-                    <input type="checkbox">
-                        <label>Magellan</label>
-                    <input type="checkbox">
-                        <label>Cartier</label>
-                </li>
-                <li>
-                    <label for="destination">Quelle prochaine destination voulez-vous explorer ?</label>
-                    <select name="destination" id="destination" required>
-                    <option value="">--Veuillez choisir une option--</option>
-                    <option value="Indes">Indes</option>
-                    <option value="Amérique">Amérique</option>
-                    <option value="Canada">Canada</option>
-                    <option value="Pacifique">Pacifique</option>
-                    </select>
-                </li>
-                <li>
-                    <label for="msg">Message :</label>
-                    <textarea required id="msg" name="user_message"></textarea>
-                </li>
-                </ul>
-                    <div class="button">
-                    <button type="submit">Envoyer le message</button>
-                    </div>
-            </form>
-    </section>
+<main style="padding-top: 120px;">
+    <div class="container">
+        <script>
+            const delay = Date.now();
+            while (Date.now() - delay < 3000) {}
+        </script>
+
+        <section class="hero-banner mb-5">
+            <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?q=80&w=4000" class="img-fluid" alt="Bannière Planète">
+            <h1 class="display-4 mt-3">Demain s'écrit aujourd'hui</h1>
+        </section>
+    </div>
+</main>
+
+<script src="https://code.jquery.com/jquery-3.7.1.js"></script>
+<script src="app.js"></script>
 </body>
 </html>
